@@ -1,5 +1,7 @@
 # AI × Frontend Weekly — email digest on Vercel
 
+> **Schedule turned off (December 2026).** The weekly email now comes from the `automation-scripts` project. To turn it on again, put the `schedules` block back in `vercel.json` (see the git history).
+
 Every Thursday it collects the week's AI-for-frontend news from about 27 feeds (Smashing, CSS-Tricks, Frontend Masters, JS Weekly, Frontend Focus, The New Stack, web.dev, Chrome devs, Vercel, Netlify, Builder.io, Addy Osmani, dev.to, Hacker News, Reddit, and GitHub releases of the AI SDK, Transformers.js, WebLLM, CopilotKit, assistant-ui, Chrome DevTools MCP and Playwright MCP). It then has Claude **search the web** for anything the feeds missed, picks the best 12–20 items, writes a "why it matters" note for each one, and emails you the digest.
 
 No framework and no npm dependencies: one function file, `api/digest.js`.

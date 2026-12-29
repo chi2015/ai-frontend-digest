@@ -1,13 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "api/digest.js": { "maxDuration": 300 }
-  },
-  "schedules": {
-    "weekly-digest": {
-      "schedule": "0 4 * * 4",
-      "path": "/api/digest",
-      "requestMethod": "GET"
+    "api/digest.js": {
+      "maxDuration": 300
     }
   }
 }
